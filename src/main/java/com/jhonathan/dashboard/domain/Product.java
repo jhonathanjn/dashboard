@@ -26,14 +26,19 @@ public class Product {
 
     private String description;
 
+    @Column(precision = 10, scale = 2, nullable = false)
     private BigDecimal price;
 
+    @Column(nullable = false)
     private Integer quantidade;
 
     @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
     private Role status = Role.ACTIVE;
 
-    private LocalDateTime creatDate;
+    private LocalDateTime createdDate;
 
     private LocalDateTime updateDate;
+
+
 }
